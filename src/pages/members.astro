@@ -43,16 +43,19 @@ const members = entries.items.map(entry => ({
 }));
 
 
-// Leadership hierarchy
+// Recognized leadership roles; the published Contentful order controls placement.
 const leadershipOrder = [
   'president',
   'president (projects)',
   'president (internal development)',
   'head of projects',
+  'head of operations',
   'head of event operations',
   'head of social life',
   'head of finance',
+  'head of sourcing',
   'head of publicity & design',
+  'case conference lead',
   'president emeritus',
   'senior advisor',
   'project manager',
@@ -64,15 +67,12 @@ function getPrimaryRole(position: unknown): string {
   return position.split(',')[0].trim().toLowerCase();
 }
 
-// Contentful display order preserves the approved sequence within each leadership role.
+// Leadership has one editable sequence across roles, rather than separate role groups.
 const byDisplayOrder = (a, b) => a.displayOrder - b.displayOrder || parseInt(a.classYear) - parseInt(b.classYear);
 
-// Keep the leadership hierarchy and roles unchanged.
-const leadershipMembers = leadershipOrder.flatMap(role => {
-  return members
-    .filter(member => getPrimaryRole(member.position) === role)
-    .sort(byDisplayOrder);
-});
+const leadershipMembers = members
+  .filter(member => leadershipOrder.includes(getPrimaryRole(member.position)))
+  .sort(byDisplayOrder);
 
 // Returning consultants retain their order; new profiles are appended in Contentful.
 const otherMembers = members
