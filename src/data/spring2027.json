@@ -1,0 +1,100 @@
+[
+  {
+    "id": "ccg-spring-2027-shake-shack",
+    "companyName": "Shake Shack",
+    "semester": "Spring 2027",
+    "pillColorFamily": "green",
+    "logo": "/assets/clients/spring-2027/shake-shack.svg",
+    "leaders": [
+      "Javed Yusuf",
+      "Dalida (Milly) Janevathanavitya"
+    ],
+    "summary": "",
+    "description": "",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Shake_Shack_logo.svg"
+  },
+  {
+    "id": "ccg-spring-2027-nba",
+    "companyName": "NBA",
+    "semester": "Spring 2027",
+    "pillColorFamily": "blue",
+    "logo": "/assets/clients/spring-2027/nba.svg",
+    "leaders": [
+      "Emmitt Rattey",
+      "Soraya Darvish"
+    ],
+    "summary": "",
+    "description": "",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:National_Basketball_Association_logo_2017-present.svg"
+  },
+  {
+    "id": "ccg-spring-2027-six-flags",
+    "companyName": "Six Flags",
+    "semester": "Spring 2027",
+    "pillColorFamily": "red",
+    "logo": "/assets/clients/spring-2027/six-flags.svg",
+    "leaders": [
+      "Sun-Jin Shah",
+      "Ani Johnson"
+    ],
+    "summary": "",
+    "description": "",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Six_Flags_logo.svg"
+  },
+  {
+    "id": "ccg-spring-2027-goodnotes",
+    "companyName": "Goodnotes",
+    "semester": "Spring 2027",
+    "pillColorFamily": "blue",
+    "logo": "/assets/clients/spring-2027/goodnotes.svg",
+    "leaders": [
+      "Sunny Yang",
+      "Michaela Hanson"
+    ],
+    "summary": "",
+    "description": "",
+    "logoSource": "https://www.goodnotes.com/"
+  },
+  {
+    "id": "ccg-spring-2027-roblox",
+    "companyName": "Roblox",
+    "semester": "Spring 2027",
+    "pillColorFamily": "red",
+    "logo": "/assets/clients/spring-2027/roblox.svg",
+    "leaders": [
+      "Nathan Liang",
+      "Jack Harrington"
+    ],
+    "summary": "",
+    "description": "",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Roblox_Logo_2022.svg"
+  },
+  {
+    "id": "ccg-spring-2027-wwf",
+    "companyName": "World Wildlife Fund",
+    "semester": "Spring 2027",
+    "pillColorFamily": "grey",
+    "logo": "/assets/clients/spring-2027/wwf.svg",
+    "leaders": [
+      "Meruka Vyas",
+      "Owen S. Erdman"
+    ],
+    "summary": "",
+    "description": "",
+    "logoSource": "https://www.wwf.org.uk/sites/default/files/wwf-logo.svg"
+  },
+  {
+    "id": "ccg-spring-2027-klaviyo",
+    "companyName": "Klaviyo",
+    "semester": "Spring 2027",
+    "pillColorFamily": "grey",
+    "logo": "/assets/clients/spring-2027/klaviyo.svg",
+    "leaders": [
+      "Rebecca Elitzur",
+      "Jason Pham"
+    ],
+    "summary": "",
+    "description": "",
+    "logoSource": "https://www.klaviyo.com/"
+  }
+]

@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/common/Navbar.astro';
 import Footer from '../components/common/Footer.astro';
 import MembersSection from '../components/members/MembersSection.astro';
+import { previewMembers } from '../lib/spring2027';
 import { normalizeLinkedInUrl } from '../lib/linkedin.mjs';
 import { loadProjectAssignments, memberProjects } from '../lib/projectAssignments';
 import '../styles/global.css';
@@ -30,7 +31,7 @@ function optimizeImage(url) {
 }
 
 const assignments = await loadProjectAssignments();
-const members = entries.items.map(entry => ({
+const members = previewMembers(entries.items).map(entry => ({
   projects: memberProjects(assignments, entry.sys.id),
   memberName: entry.fields.memberName,
   displayOrder: typeof entry.fields.displayOrder === "number" ? entry.fields.displayOrder : Number.MAX_SAFE_INTEGER,
@@ -56,6 +57,7 @@ const leadershipOrder = [
   'head of sourcing',
   'head of publicity & design',
   'case conference lead',
+  'head of case competition',
   'president emeritus',
   'senior advisor',
   'project manager',

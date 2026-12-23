@@ -1,4 +1,4 @@
-export const projectPillFamilies = ['red','cream','brown','green','blue','orange','purple'] as const;
+export const projectPillFamilies = ['red','cream','brown','green','blue','orange','purple','grey'] as const;
 export type ProjectPillFamily = typeof projectPillFamilies[number];
 
 // Based on the actual portfolio logos. Neutral and multicolor marks use warm brown.
