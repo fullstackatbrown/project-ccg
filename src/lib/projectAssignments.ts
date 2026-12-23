@@ -1,4 +1,3 @@
-import { previewAssignments, spring2027Preview } from './spring2027';
 import { contentfulClient } from './contentful';
 import { projectPillColor } from './projectPillColors';
 
@@ -13,9 +12,7 @@ export async function loadProjectAssignments() {
    name:fields.personName, role:fields.role, order:fields.displayOrder || 0,
    colorFamily:fields.project?.fields?.pillColorFamily};
  }).filter(assignment=>assignment.projectId).sort((a,b)=>semesterRank(b.semester)-semesterRank(a.semester) || a.order-b.order);
- if (!spring2027Preview) return assignments;
- const members = await contentfulClient.getEntries({content_type:'member', limit:1000});
- return previewAssignments(assignments, members.items);
+ return assignments;
 }
 
 export function memberProjects(assignments:any[], memberId:string) {

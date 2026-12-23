@@ -11,8 +11,6 @@ import { fetchClients } from '../../contentfulStatic.js';
 import { contentfulClient } from "../lib/contentful.ts";
 import ClientPortfolio from '../components/clients/ClientPortfolio.astro';
 import ProjectDetails from '../components/portfolio/ProjectDetails.astro';
-import { previewPortfolio } from '../lib/spring2027';
-import { loadProjectAssignments } from '../lib/projectAssignments';
 import { preparePortfolio } from '../lib/portfolio';
 
 
@@ -20,7 +18,7 @@ import { loadEditorial, assetUrl } from '../lib/editorial';
 const editorial = await loadEditorial();
 const page = editorial.page;
 const projects = await fetchClients();
-const portfolio = previewPortfolio(preparePortfolio(projects, editorial), await loadProjectAssignments());
+const portfolio = preparePortfolio(projects, editorial);
 
 const entries = await contentfulClient.getEntries({
   content_type: "images"

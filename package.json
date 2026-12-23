@@ -10,9 +10,7 @@
     "deploy": "gh-pages -d dist",
     "review:prepare": "npm run build && node scripts/prepare-review.mjs",
     "review:deploy": "npm run review:prepare && npx --yes vercel@65.9.0 deploy .review-preview --prod --project=ccg-design-review-20261031 --create-if-missing --scope=nate-3269",
-    "review:preview": "npm run review:prepare && npx --yes vercel@65.9.0 deploy .review-preview --environment=preview --project=ccg-design-review-20261031 --create-if-missing --scope=nate-3269",
-    "dev:spring2027": "SPRING_2027_PREVIEW=true astro dev --host 127.0.0.1 --port 4322",
-    "build:spring2027": "SPRING_2027_PREVIEW=true astro build"
+    "review:preview": "npm run review:prepare && npx --yes vercel@65.9.0 deploy .review-preview --environment=preview --project=ccg-design-review-20261031 --create-if-missing --scope=nate-3269"
   },
   "dependencies": {
     "@astrojs/vercel": "^8.1.4",

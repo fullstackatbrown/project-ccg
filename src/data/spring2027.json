@@ -1,19 +1,5 @@
 [
   {
-    "id": "ccg-spring-2027-shake-shack",
-    "companyName": "Shake Shack",
-    "semester": "Spring 2027",
-    "pillColorFamily": "green",
-    "logo": "/assets/clients/spring-2027/shake-shack.svg",
-    "leaders": [
-      "Javed Yusuf",
-      "Dalida (Milly) Janevathanavitya"
-    ],
-    "summary": "",
-    "description": "",
-    "logoSource": "https://commons.wikimedia.org/wiki/File:Shake_Shack_logo.svg"
-  },
-  {
     "id": "ccg-spring-2027-nba",
     "companyName": "NBA",
     "semester": "Spring 2027",
@@ -28,18 +14,32 @@
     "logoSource": "https://commons.wikimedia.org/wiki/File:National_Basketball_Association_logo_2017-present.svg"
   },
   {
-    "id": "ccg-spring-2027-six-flags",
-    "companyName": "Six Flags",
+    "id": "ccg-spring-2027-roblox",
+    "companyName": "Roblox",
     "semester": "Spring 2027",
-    "pillColorFamily": "red",
-    "logo": "/assets/clients/spring-2027/six-flags.svg",
+    "pillColorFamily": "blue",
+    "logo": "/assets/clients/spring-2027/roblox.svg",
     "leaders": [
-      "Sun-Jin Shah",
-      "Ani Johnson"
+      "Nathan Liang",
+      "Jack Harrington"
     ],
     "summary": "",
     "description": "",
-    "logoSource": "https://commons.wikimedia.org/wiki/File:Six_Flags_logo.svg"
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Roblox_Logo_2022.svg"
+  },
+  {
+    "id": "ccg-spring-2027-shake-shack",
+    "companyName": "Shake Shack",
+    "semester": "Spring 2027",
+    "pillColorFamily": "green",
+    "logo": "/assets/clients/spring-2027/shake-shack.svg",
+    "leaders": [
+      "Javed Yusuf",
+      "Dalida (Milly) Janevathanavitya"
+    ],
+    "summary": "",
+    "description": "",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Shake_Shack_logo.svg"
   },
   {
     "id": "ccg-spring-2027-goodnotes",
@@ -56,18 +56,18 @@
     "logoSource": "https://www.goodnotes.com/"
   },
   {
-    "id": "ccg-spring-2027-roblox",
-    "companyName": "Roblox",
+    "id": "ccg-spring-2027-six-flags",
+    "companyName": "Six Flags",
     "semester": "Spring 2027",
     "pillColorFamily": "red",
-    "logo": "/assets/clients/spring-2027/roblox.svg",
+    "logo": "/assets/clients/spring-2027/six-flags.svg",
     "leaders": [
-      "Nathan Liang",
-      "Jack Harrington"
+      "Sun-Jin Shah",
+      "Ani Johnson"
     ],
     "summary": "",
     "description": "",
-    "logoSource": "https://commons.wikimedia.org/wiki/File:Roblox_Logo_2022.svg"
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Six_Flags_logo.svg"
   },
   {
     "id": "ccg-spring-2027-wwf",
