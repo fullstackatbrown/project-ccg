@@ -995,6 +995,7 @@ html { scroll-padding-top:110px; }
 .member-project-pill span {font-size:10.5px;font-weight:450;white-space:nowrap;}
 .member-project-pill.project-tone-red {background:#f3e3e6;color:#72142f;}
 .member-project-pill.project-tone-cream {background:#f4e6c9;color:#614515;}
+.member-project-pill.project-tone-grey {background:#e7e6e4;color:#4d4c49;}
 .member-project-pill.project-tone-brown {background:#e8e3df;color:#49372f;}
 .member-project-pill.project-tone-green {background:#e3ebdf;color:#34533c;}
 .member-project-pill.project-tone-blue {background:#e1e8ef;color:#344e68;}

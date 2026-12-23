@@ -14,7 +14,8 @@ export async function loadEditorial() {
    && home.alumniIndustries?.length > 0 && home.alumniIndustries.every((group:any)=>group.fields?.destinations?.length > 0 && group.fields.destinations.every((entry:any)=>assetUrl(entry.fields?.logo)))
    && home.clientsPage?.fields?.processSteps?.length > 0 && home.clientsPage.fields.processSteps.every((entry:any)=>entry.fields?.title && entry.fields?.description);
   const portfolio = home.clientsPage?.fields?.portfolio;
-  const portfolioReady = home.clientsPage?.fields?.portfolioReleaseVersion === '2026-11-01' && portfolio?.length > 0 && portfolio.every((entry:any)=>entry.fields?.companyName && entry.fields?.semester && entry.fields?.summary) && home.featuredClients.every((entry:any)=>portfolio.some((project:any)=>project.sys.id===entry.sys.id));
+  // New engagements can be published with confirmed leaders before a writeup is available.
+  const portfolioReady = home.clientsPage?.fields?.portfolioReleaseVersion === '2026-11-01' && portfolio?.length > 0 && portfolio.every((entry:any)=>entry.fields?.companyName && entry.fields?.semester) && home.featuredClients.every((entry:any)=>portfolio.some((project:any)=>project.sys.id===entry.sys.id));
   if(!migrated || !referencesReady || !portfolioReady || !home.clubDescription?.trim()) {
    throw new Error('Contentful launch preparation is incomplete. Run the approved CMS migration before deploying the redesigned site.');
   }
